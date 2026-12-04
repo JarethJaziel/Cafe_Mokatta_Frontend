@@ -45,3 +45,9 @@ Thumbs.db
 
 # Lighthouse CI
 /.lighthouseci
+
+# Playwright E2E & local env
+/playwright-report
+/test-results
+/blob-report
+.env

@@ -6,9 +6,13 @@ module.exports = {
       url: ['http://localhost/inventory', 'http://localhost/login'],
       numberOfRuns: 1,
       puppeteerScript: './lhci-auth.cjs',
+      puppeteerLaunchOptions: {
+        args: ['--no-sandbox', '--disable-setuid-sandbox'],
+      },
       settings: {
         preset: 'desktop',
         disableStorageReset: true,
+        chromeFlags: '--no-sandbox --disable-dev-shm-usage',
         onlyCategories: ['performance', 'accessibility', 'best-practices'],
       },
     },
